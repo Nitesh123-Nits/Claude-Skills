@@ -59,8 +59,8 @@ class LedgerTemplateTest {
     static class Config {
         @Bean DataSource dataSource() {
             return new DriverManagerDataSource(
-                    env("LEDGER_DB_URL", "jdbc:postgresql://localhost:5432/ledger_test"),
-                    env("LEDGER_DB_USER", "postgres"), env("LEDGER_DB_PASSWORD", "postgres"));
+                    env("TEST_DB_URL", "jdbc:postgresql://localhost:5432/skill_test"),
+                    env("TEST_DB_USER", "postgres"), env("TEST_DB_PASSWORD", "postgres"));
         }
         @Bean PlatformTransactionManager transactionManager(DataSource ds) { return new DataSourceTransactionManager(ds); }
         @Bean JdbcClient jdbcClient(DataSource ds) { return JdbcClient.create(ds); }

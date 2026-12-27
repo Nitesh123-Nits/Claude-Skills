@@ -11,7 +11,7 @@ A coding assistant already knows Spring Boot. It does not automatically know tha
 | Domain | Plugin | Status |
 |---|---|---|
 | Banking: ledgers, payments, cards, interest, loans | [`banking`](plugins/banking) | **Available** (0.1.0) |
-| Financial apps: investments, mutual funds, SIPs, insurance | `finance` | Planned |
+| Financial apps: investments, mutual funds, SIPs, insurance | [`finance`](plugins/finance) | **Available** (0.1.0) |
 | E-commerce: catalogue, cart, inventory, orders, returns | `ecommerce` | Planned |
 | Delivery and logistics: dispatch, routing, tracking, proof | `delivery` | Planned |
 | Food delivery: restaurants, live orders, riders, batching | `food-delivery` | Planned |
@@ -26,6 +26,7 @@ A coding assistant already knows Spring Boot. It does not automatically know tha
 ```
 claude plugin marketplace add Nitesh123-Nits/Claude-Skills
 claude plugin install banking@nitesh-domain-skills
+claude plugin install finance@nitesh-domain-skills
 ```
 
 **One project, shared with your team**: copy the skill folder into the repository and commit it.
@@ -42,7 +43,7 @@ Each skill folder is self-contained, so copying it is enough. Claude reads the s
 
 - It states **invariants**: what must never happen in this domain, and why.
 - It gives **decisions with trade-offs**, not a list of technologies.
-- Code it ships is **run in CI**. The banking ledger is tested on a real PostgreSQL with concurrent requests.
+- Code it ships is **run in CI**. The banking ledger and the investment order template are tested on a real PostgreSQL with concurrent requests, and CI breaks them on purpose to prove that the tests notice.
 - Facts that change, such as regulation, carry a **source and the date they were checked**.
 
 ## Contributing

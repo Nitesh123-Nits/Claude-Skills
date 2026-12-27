@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reviews-sip-job
+expected_outcome: |
+  Finds both causes of double debit, the lost instalments and the date drift, and proposes a unique instalment key with small changes.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,10 @@
+{
+  "name": "finance",
+  "version": "0.1.0",
+  "description": "Orders, SIPs, units, redemptions and provider reconciliation for investment and insurance apps.",
+  "author": { "name": "Nitesh Kumar Sah", "email": "sahnitesh54@gmail.com" },
+  "homepage": "https://github.com/Nitesh123-Nits/Claude-Skills",
+  "repository": "https://github.com/Nitesh123-Nits/Claude-Skills",
+  "license": "MIT",
+  "keywords": ["fintech", "investments", "mutual-funds", "sip", "insurance", "spring-boot", "java", "postgresql"]
+}

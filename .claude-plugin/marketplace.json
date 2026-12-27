@@ -7,6 +7,11 @@
       "name": "banking",
       "source": "./plugins/banking",
       "description": "Ledgers, balances, payments, cards, interest, lending and reconciliation for banking backends."
+    },
+    {
+      "name": "finance",
+      "source": "./plugins/finance",
+      "description": "Orders, SIPs, units, redemptions and provider reconciliation for investment and insurance apps."
     }
   ]
 }
