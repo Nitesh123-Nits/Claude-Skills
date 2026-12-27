@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: partial-refund-with-coupon
+expected_outcome: |
+  Splits the discount over the lines, refunds what was paid for the piece, and uses running totals so that all pieces add up.

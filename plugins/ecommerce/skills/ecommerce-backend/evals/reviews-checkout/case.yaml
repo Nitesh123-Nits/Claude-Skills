@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reviews-checkout
+expected_outcome: |
+  Explains both incidents from the code, finds the charge inside the transaction and the missing idempotency, and proposes small fixes.
+context:
+  scaffold_script: place-files.sh

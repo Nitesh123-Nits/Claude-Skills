@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: small-shop-overengineering
+expected_outcome: |
+  Advises one application with one database, shows that a conditional update prevents overselling, keeps the few things that matter, and names signs for splitting later.

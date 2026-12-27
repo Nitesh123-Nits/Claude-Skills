@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        domain: [banking, finance]
+        domain: [banking, finance, ecommerce]
     services:
       postgres:
         image: postgres:16

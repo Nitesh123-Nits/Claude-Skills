@@ -1,0 +1,10 @@
+{
+  "name": "ecommerce",
+  "version": "0.1.0",
+  "description": "Stock, pricing, checkout, coupons, orders, returns and marketplace settlement for online shops.",
+  "author": { "name": "Nitesh Kumar Sah", "email": "sahnitesh54@gmail.com" },
+  "homepage": "https://github.com/Nitesh123-Nits/Claude-Skills",
+  "repository": "https://github.com/Nitesh123-Nits/Claude-Skills",
+  "license": "MIT",
+  "keywords": ["ecommerce", "inventory", "checkout", "orders", "returns", "spring-boot", "java", "postgresql"]
+}

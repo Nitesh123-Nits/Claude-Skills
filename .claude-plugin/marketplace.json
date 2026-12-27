@@ -12,6 +12,11 @@
       "name": "finance",
       "source": "./plugins/finance",
       "description": "Orders, SIPs, units, redemptions and provider reconciliation for investment and insurance apps."
+    },
+    {
+      "name": "ecommerce",
+      "source": "./plugins/ecommerce",
+      "description": "Stock, pricing, checkout, coupons, orders, returns and marketplace settlement for online shops."
     }
   ]
 }
