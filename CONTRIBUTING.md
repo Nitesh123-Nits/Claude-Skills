@@ -35,6 +35,7 @@ tests/<domain>/                      tests for the code the skill ships
 python3 scripts/validate.py
 python3 -m unittest discover -s tests/banking -p 'test_*.py'
 mvn -f tests/banking/pom.xml test
+tests/banking/check_tests_catch_bugs.sh
 ```
 
 The Maven tests need PostgreSQL. **They drop and recreate the `public` schema**, so point them only at an empty database. Defaults: `jdbc:postgresql://localhost:5432/ledger_test`, user and password `postgres`. Override them with `LEDGER_DB_URL`, `LEDGER_DB_USER` and `LEDGER_DB_PASSWORD`.

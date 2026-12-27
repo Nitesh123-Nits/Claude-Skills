@@ -54,7 +54,7 @@ LINE_RULES = [
 COMPILED = [(r, s, t, re.compile(p, re.IGNORECASE if r in ("float-money", "ledger-mutation", "sensitive-data-in-log")
                                  or t == SQL else 0), w) for r, s, t, p, w in LINE_RULES]
 REMOTE_CALL = re.compile(
-    r"\b(?:restTemplate|restClient|webClient|\w*(?:Gateway|FeignClient|HttpClient))\s*\.\s*\w+\s*\(")
+    r"\b(?!jdbcClient\b)(?:restTemplate|\w+Gateway|\w+Client)\s*\.\s*\w+\s*\(")
 TRANSACTIONAL = re.compile(r"@Transactional\b")
 
 

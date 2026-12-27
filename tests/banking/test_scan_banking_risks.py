@@ -64,7 +64,8 @@ class ScannerTest(unittest.TestCase):
   void a() {
     repo.save(x);
     npciGateway.send("}");
-    npciGateway.send(x);
+    fraudClient.check(x);
+    jdbcClient.sql(x);
   }
   void b() {
     npciGateway.send(x);

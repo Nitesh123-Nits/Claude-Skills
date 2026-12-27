@@ -31,3 +31,4 @@ jobs:
           cache: maven
           cache-dependency-path: tests/banking/pom.xml
       - run: mvn -B -ntp -f tests/banking/pom.xml test
+      - run: tests/banking/check_tests_catch_bugs.sh
