@@ -41,4 +41,4 @@ What they share (idempotency, outbox, authorisation, testing on a real database)
 - Restaurants, riders and live orders: `food-delivery`
 - Anything else: `foundations`
 
-`banking`, `finance` and `ecommerce` are available so far. The others are planned, and this page is their starting brief.
+`banking`, `finance`, `ecommerce` and `delivery` are available so far. The others are planned, and this page is their starting brief.

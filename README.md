@@ -13,7 +13,7 @@ A coding assistant already knows Spring Boot. It does not automatically know tha
 | Banking: ledgers, payments, cards, interest, loans | [`banking`](plugins/banking) | **Available** (0.1.0) |
 | Financial apps: investments, mutual funds, SIPs, insurance | [`finance`](plugins/finance) | **Available** (0.1.0) |
 | E-commerce: stock, pricing, checkout, orders, returns | [`ecommerce`](plugins/ecommerce) | **Available** (0.1.0) |
-| Delivery and logistics: dispatch, routing, tracking, proof | `delivery` | Planned |
+| Delivery and logistics: parcels, dispatch, tracking, proof, cash | [`delivery`](plugins/delivery) | **Available** (0.1.0) |
 | Food delivery: restaurants, live orders, riders, batching | `food-delivery` | Planned |
 | General applications: the foundations every backend shares | `foundations` | Planned |
 
@@ -28,6 +28,7 @@ claude plugin marketplace add Nitesh123-Nits/Claude-Skills
 claude plugin install banking@nitesh-domain-skills
 claude plugin install finance@nitesh-domain-skills
 claude plugin install ecommerce@nitesh-domain-skills
+claude plugin install delivery@nitesh-domain-skills
 ```
 
 **One project, shared with your team**: copy the skill folder into the repository and commit it.
@@ -44,7 +45,7 @@ Each skill folder is self-contained, so copying it is enough. Claude reads the s
 
 - It states **invariants**: what must never happen in this domain, and why.
 - It gives **decisions with trade-offs**, not a list of technologies.
-- Code it ships is **run in CI**. The ledger, investment order and shop templates are tested on a real PostgreSQL with concurrent requests, and CI breaks them on purpose to prove that the tests notice.
+- Code it ships is **run in CI**. The ledger, investment order, shop and parcel templates are tested on a real PostgreSQL with concurrent requests, and CI breaks them on purpose to prove that the tests notice.
 - Facts that change, such as regulation, carry a **source and the date they were checked**.
 
 ## Contributing

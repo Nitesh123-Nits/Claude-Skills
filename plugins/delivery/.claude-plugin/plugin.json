@@ -1,0 +1,10 @@
+{
+  "name": "delivery",
+  "version": "0.1.0",
+  "description": "Parcels, scans, dispatch, proof of delivery, returns, cash on delivery and carrier integrations for logistics.",
+  "author": { "name": "Nitesh Kumar Sah", "email": "sahnitesh54@gmail.com" },
+  "homepage": "https://github.com/Nitesh123-Nits/Claude-Skills",
+  "repository": "https://github.com/Nitesh123-Nits/Claude-Skills",
+  "license": "MIT",
+  "keywords": ["logistics", "delivery", "dispatch", "tracking", "last-mile", "spring-boot", "java", "postgresql"]
+}

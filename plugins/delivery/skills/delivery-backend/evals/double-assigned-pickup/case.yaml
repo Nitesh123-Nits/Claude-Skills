@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: double-assigned-pickup
+expected_outcome: |
+  Explains the read then write race and replaces it by a conditional update, handles repeated taps, expiry and lost pushes, without adding a distributed lock.

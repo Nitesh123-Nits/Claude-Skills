@@ -17,6 +17,11 @@
       "name": "ecommerce",
       "source": "./plugins/ecommerce",
       "description": "Stock, pricing, checkout, coupons, orders, returns and marketplace settlement for online shops."
+    },
+    {
+      "name": "delivery",
+      "source": "./plugins/delivery",
+      "description": "Parcels, scans, dispatch, proof of delivery, returns, cash on delivery and carrier integrations for logistics."
     }
   ]
 }

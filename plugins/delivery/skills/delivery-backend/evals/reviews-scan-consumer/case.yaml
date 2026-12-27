@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reviews-scan-consumer
+expected_outcome: |
+  Explains both complaints from the code: status is set in order of arrival, and repeats are not detected. Proposes event ids, a comparison of event times and terminal states.
+context:
+  scaffold_script: place-files.sh
