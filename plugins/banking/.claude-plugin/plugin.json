@@ -1,0 +1,10 @@
+{
+  "name": "banking",
+  "version": "0.1.0",
+  "description": "Ledgers, balances, payments, cards, interest, lending and reconciliation for banking backends.",
+  "author": { "name": "Nitesh Kumar Sah", "email": "sahnitesh54@gmail.com" },
+  "homepage": "https://github.com/Nitesh123-Nits/Claude-Skills",
+  "repository": "https://github.com/Nitesh123-Nits/Claude-Skills",
+  "license": "MIT",
+  "keywords": ["banking", "ledger", "payments", "spring-boot", "java", "postgresql"]
+}

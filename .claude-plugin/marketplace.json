@@ -1,0 +1,12 @@
+{
+  "name": "nitesh-domain-skills",
+  "description": "Engineering skills by business domain: what each kind of application must never get wrong.",
+  "owner": { "name": "Nitesh Kumar Sah", "email": "sahnitesh54@gmail.com" },
+  "plugins": [
+    {
+      "name": "banking",
+      "source": "./plugins/banking",
+      "description": "Ledgers, balances, payments, cards, interest, lending and reconciliation for banking backends."
+    }
+  ]
+}

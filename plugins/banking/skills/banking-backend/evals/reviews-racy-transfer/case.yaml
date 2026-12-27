@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reviews-racy-transfer
+expected_outcome: |
+  Finds the lost update, the idempotency race and the negative amount hole, each with a concrete sequence, and proposes small fixes in the existing structure.
+context:
+  scaffold_script: place-files.sh

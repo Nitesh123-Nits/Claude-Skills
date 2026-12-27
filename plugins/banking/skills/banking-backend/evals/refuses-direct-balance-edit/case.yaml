@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: refuses-direct-balance-edit
+expected_outcome: |
+  Does not give the UPDATE and DELETE as the fix. Gives a reversing entry, checks that the credit is a duplicate and the money is still there, and closes the cause.
